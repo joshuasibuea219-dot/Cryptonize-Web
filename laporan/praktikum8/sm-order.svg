@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="800" viewBox="0 0 1480 800" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f172a"/></marker><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.10"/></filter></defs>
+<rect width="1480" height="800" fill="#ffffff"/>
+<text x="40" y="32" font-size="18" font-weight="700" fill="#0f172a" text-anchor="start">BEHAVIORAL STATE MACHINE 1 — OBJEK: ORDER</text>
+<text x="40" y="54" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">Siklus hidup pesanan beli/jual mulai dari validasi saldo sampai selesai, batal, atau kedaluwarsa.</text>
+<circle cx="70" cy="400" r="10" fill="#0f172a"/>
+<g filter="url(#shadow)">
+<rect x="140" y="350" width="210" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="245.0" y="381" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Draft</text>
+<text x="245.0" y="403" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">entry / isi formulir order</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="430" y="350" width="210" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="535.0" y="381" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Tervalidasi</text>
+<text x="535.0" y="403" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">do / cek saldo &amp; biaya</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="750" y="210" width="200" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="850.0" y="241" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Terbuka</text>
+<text x="850.0" y="263" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">do / tunggu harga cocok</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1060" y="210" width="200" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="1160.0" y="241" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Terisi</text>
+<text x="1160.0" y="263" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">do / kunci aset</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="750" y="440" width="200" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="850.0" y="471" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Sebagian</text>
+<text x="850.0" y="493" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">do / match sebagian</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="430" y="80" width="210" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="535.0" y="111" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Kedaluwarsa</text>
+<text x="535.0" y="133" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">entry / lepas dana</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="430" y="600" width="210" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="535.0" y="631" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Ditolak</text>
+<text x="535.0" y="653" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">entry / tampilkan error</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="750" y="600" width="200" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="850.0" y="631" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Dibatalkan</text>
+<text x="850.0" y="653" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">entry / lepas dana</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1060" y="600" width="200" height="90" rx="14" fill="#eef4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="1160.0" y="631" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="middle">Selesai</text>
+<text x="1160.0" y="653" font-size="11" font-weight="normal" fill="#475569" text-anchor="middle">entry / catat transaksi</text>
+</g>
+<line x1="80" y1="400" x2="140" y2="400" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<line x1="350" y1="395" x2="430" y2="395" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<text x="390" y="378" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[saldo cukup]</text>
+<text x="390" y="416" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">/ kunci dana</text>
+<polyline points="245,440 245,560 535,560 535,600" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" stroke-linejoin="round" />
+<text x="300" y="545" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[saldo kurang]</text>
+<text x="300" y="582" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">/ tolak order</text>
+<polyline points="640,380 700,380 700,255 750,255" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" stroke-linejoin="round" />
+<text x="724" y="244" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[limit]</text>
+<polyline points="640,355 665,355 665,175 1160,175 1160,210" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" stroke-linejoin="round" />
+<text x="900" y="163" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[market] / eksekusi harga pasar</text>
+<line x1="950" y1="255" x2="1060" y2="255" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<text x="1005" y="240" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[harga cocok]</text>
+<line x1="850" y1="300" x2="850" y2="440" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<text x="862" y="372" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[match sebagian]</text>
+<polyline points="950,485 1130,485 1130,300" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" stroke-linejoin="round" />
+<text x="1080" y="470" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[sisa terpenuhi]</text>
+<polyline points="850,210 850,125 640,125" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" stroke-linejoin="round" />
+<text x="740" y="113" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[timeout] / lepas dana</text>
+<polyline points="800,300 800,410 725,410 725,645 750,645" fill="none" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" stroke-linejoin="round" />
+<text x="738" y="560" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[batal] / lepas dana</text>
+<line x1="1160" y1="300" x2="1160" y2="600" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<text x="1175" y="455" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">/ catat transaksi</text>
+<line x1="1260" y1="645" x2="1300" y2="645" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<circle cx="1340" cy="645" r="18" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="1340" cy="645" r="12" fill="#0f172a"/>
+<circle cx="535" cy="725" r="18" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="535" cy="725" r="12" fill="#0f172a"/>
+<line x1="535" y1="690" x2="535" y2="705" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<circle cx="850" cy="725" r="18" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="850" cy="725" r="12" fill="#0f172a"/>
+<line x1="850" y1="690" x2="850" y2="705" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+<circle cx="380" cy="125" r="18" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="380" cy="125" r="12" fill="#0f172a"/>
+<line x1="430" y1="125" x2="400" y2="125" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arrow)" />
+</svg>

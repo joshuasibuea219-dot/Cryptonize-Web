@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f172a"/></marker><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.10"/></filter></defs>
+<rect width="1600" height="1050" fill="#ffffff"/>
+<text x="40" y="28" font-size="18" font-weight="700" fill="#0f172a" text-anchor="start">CLASS DIAGRAM — CRYPTONIZE WEB (PBLIF3-PA04)</text>
+<text x="40" y="50" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="start">Entitas inti: pengguna, akun trading, pasar, order, transaksi, progres belajar, materi, kuis, dan soal.</text>
+<g filter="url(#shadow)">
+<rect x="50" y="80" width="340" height="231" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 50 86 Q 50 80 56 80 L 384 80 Q 390 80 390 86 L 390 114 L 50 114 Z" fill="#1f6feb"/>
+<text x="220.0" y="103" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">User</text>
+</g>
+<text x="62" y="137" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- id: string</text>
+<text x="62" y="156" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- nama: string</text>
+<text x="62" y="175" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- email: string</text>
+<text x="62" y="194" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- username: string</text>
+<text x="62" y="213" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- role: UserRole</text>
+<text x="62" y="232" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- preferensi: Preferensi</text>
+<line x1="50" y1="247" x2="390" y2="247" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62" y="267" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ login(): Session</text>
+<text x="62" y="286" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ updateProfile(): void</text>
+<text x="62" y="305" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ logout(): void</text>
+<g filter="url(#shadow)">
+<rect x="630" y="80" width="340" height="174" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 630 86 Q 630 80 636 80 L 964 80 Q 970 80 970 86 L 970 114 L 630 114 Z" fill="#1f6feb"/>
+<text x="800.0" y="103" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Akun</text>
+</g>
+<text x="642" y="137" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- userId: string</text>
+<text x="642" y="156" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- balances: Map&lt;Aset, number&gt;</text>
+<text x="642" y="175" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- transactions: Transaksi[]</text>
+<line x1="630" y1="190" x2="970" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+<text x="642" y="210" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ deposit(nominal): void</text>
+<text x="642" y="229" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ withdraw(nominal): void</text>
+<text x="642" y="248" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ convert(dari, ke): void</text>
+<g filter="url(#shadow)">
+<rect x="1210" y="80" width="340" height="193" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 1210 86 Q 1210 80 1216 80 L 1544 80 Q 1550 80 1550 86 L 1550 114 L 1210 114 Z" fill="#1f6feb"/>
+<text x="1380.0" y="103" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Transaksi</text>
+</g>
+<text x="1222" y="137" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- id: string</text>
+<text x="1222" y="156" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- kind: Kind</text>
+<text x="1222" y="175" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- symbol: string</text>
+<text x="1222" y="194" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- amount: number</text>
+<text x="1222" y="213" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- valueUsdt: number</text>
+<text x="1222" y="232" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- status: Status</text>
+<line x1="1210" y1="247" x2="1550" y2="247" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1222" y="267" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ catat(): void</text>
+<g filter="url(#shadow)">
+<rect x="50" y="430" width="340" height="193" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 50 436 Q 50 430 56 430 L 384 430 Q 390 430 390 436 L 390 464 L 50 464 Z" fill="#1f6feb"/>
+<text x="220.0" y="453" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Progres</text>
+</g>
+<text x="62" y="487" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- userId: string</text>
+<text x="62" y="506" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- materiId: string</text>
+<text x="62" y="525" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- bagianSelesai: number[]</text>
+<text x="62" y="544" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- skorKuis: Map&lt;string, number&gt;</text>
+<line x1="50" y1="559" x2="390" y2="559" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62" y="579" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ tandaiBagian(): void</text>
+<text x="62" y="598" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ simpanSkor(): void</text>
+<text x="62" y="617" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ reset(): void</text>
+<g filter="url(#shadow)">
+<rect x="630" y="430" width="340" height="269" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 630 436 Q 630 430 636 430 L 964 430 Q 970 430 970 436 L 970 464 L 630 464 Z" fill="#1f6feb"/>
+<text x="800.0" y="453" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Order</text>
+</g>
+<text x="642" y="487" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- id: string</text>
+<text x="642" y="506" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- symbol: string</text>
+<text x="642" y="525" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- side: Side</text>
+<text x="642" y="544" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- type: OrderType</text>
+<text x="642" y="563" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- price: number</text>
+<text x="642" y="582" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- amount: number</text>
+<text x="642" y="601" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- status: OrderStatus</text>
+<line x1="630" y1="616" x2="970" y2="616" stroke="#cbd5e1" stroke-width="1"/>
+<text x="642" y="636" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ validasi(): boolean</text>
+<text x="642" y="655" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ cocokkan(): void</text>
+<text x="642" y="674" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ batalkan(): void</text>
+<text x="642" y="693" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ selesai(): void</text>
+<g filter="url(#shadow)">
+<rect x="1210" y="430" width="340" height="193" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 1210 436 Q 1210 430 1216 430 L 1544 430 Q 1550 430 1550 436 L 1550 464 L 1210 464 Z" fill="#1f6feb"/>
+<text x="1380.0" y="453" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Pasar</text>
+</g>
+<text x="1222" y="487" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- symbol: string</text>
+<text x="1222" y="506" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- nama: string</text>
+<text x="1222" y="525" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- harga: number</text>
+<text x="1222" y="544" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- change24h: number</text>
+<text x="1222" y="563" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- marketCap: number</text>
+<line x1="1210" y1="578" x2="1550" y2="578" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1222" y="598" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ hargaTerakhir(): number</text>
+<text x="1222" y="617" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ perbaruiHarga(): void</text>
+<g filter="url(#shadow)">
+<rect x="50" y="800" width="340" height="212" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 50 806 Q 50 800 56 800 L 384 800 Q 390 800 390 806 L 390 834 L 50 834 Z" fill="#1f6feb"/>
+<text x="220.0" y="823" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Materi</text>
+</g>
+<text x="62" y="857" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- id: string</text>
+<text x="62" y="876" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- judul: string</text>
+<text x="62" y="895" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- topik: Topik</text>
+<text x="62" y="914" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- ringkasan: string</text>
+<text x="62" y="933" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- sections: Section[]</text>
+<line x1="50" y1="948" x2="390" y2="948" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62" y="968" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ hitungWaktuBaca(): number</text>
+<text x="62" y="987" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ tandaiSelesai(): void</text>
+<text x="62" y="1006" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ navigasi(): Materi</text>
+<g filter="url(#shadow)">
+<rect x="630" y="800" width="340" height="231" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 630 806 Q 630 800 636 800 L 964 800 Q 970 800 970 806 L 970 834 L 630 834 Z" fill="#1f6feb"/>
+<text x="800.0" y="823" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Kuis</text>
+</g>
+<text x="642" y="857" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- id: string</text>
+<text x="642" y="876" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- judul: string</text>
+<text x="642" y="895" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- materiId: string</text>
+<text x="642" y="914" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- soal: Soal[]</text>
+<text x="642" y="933" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- durasiDetik: number</text>
+<line x1="630" y1="948" x2="970" y2="948" stroke="#cbd5e1" stroke-width="1"/>
+<text x="642" y="968" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ mulai(): SesiKuis</text>
+<text x="642" y="987" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ jawab(soalId, pilihan): void</text>
+<text x="642" y="1006" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ tinjau(): void</text>
+<text x="642" y="1025" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ nilai(): number</text>
+<g filter="url(#shadow)">
+<rect x="1210" y="800" width="340" height="155" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<path d="M 1210 806 Q 1210 800 1216 800 L 1544 800 Q 1550 800 1550 806 L 1550 834 L 1210 834 Z" fill="#1f6feb"/>
+<text x="1380.0" y="823" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Soal</text>
+</g>
+<text x="1222" y="857" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- id: string</text>
+<text x="1222" y="876" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- pertanyaan: string</text>
+<text x="1222" y="895" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- pilihan: string[]</text>
+<text x="1222" y="914" font-size="12.4" font-weight="normal" fill="#0f172a" text-anchor="start">- jawabanBenar: number</text>
+<line x1="1210" y1="929" x2="1550" y2="929" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1222" y="949" font-size="12.4" font-weight="normal" fill="#0b4aa2" text-anchor="start">+ cekJawaban(pilihan): boolean</text>
+<line x1="390" y1="195.5" x2="630" y2="167.0" stroke="#0f172a" stroke-width="1.6" />
+<text x="400" y="187.5" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="605" y="159.0" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<line x1="220" y1="311" x2="220" y2="430" stroke="#0f172a" stroke-width="1.6" />
+<text x="230" y="333" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="230" y="422" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<line x1="800" y1="254" x2="800" y2="430" stroke="#0f172a" stroke-width="1.6" />
+<text x="810" y="276" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="810" y="422" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<line x1="970" y1="167.0" x2="1210" y2="176.5" stroke="#0f172a" stroke-width="1.6" />
+<text x="985" y="159.0" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1190" y="168.5" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<line x1="220" y1="623" x2="220" y2="800" stroke="#0f172a" stroke-width="1.6" />
+<text x="230" y="645" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="230" y="792" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<line x1="390" y1="906.0" x2="630" y2="915.5" stroke="#0f172a" stroke-width="1.6" />
+<text x="405" y="898.0" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="605" y="907.5" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<line x1="970" y1="915.5" x2="1210" y2="877.5" stroke="#0f172a" stroke-width="1.6" />
+<text x="985" y="907.5" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1190" y="869.5" font-size="11.5" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">2..*</text>
+<line x1="970" y1="564.5" x2="1210" y2="526.5" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#arrow)" />
+<text x="1090" y="555.5" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">membaca harga acuan</text>
+<polyline points="630,860 520,860 520,600 390,600" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#arrow)" stroke-linejoin="round" />
+<text x="525" y="720" font-size="11" fill="#0f172a" text-anchor="start" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">menyimpan skor</text>
+<text x="40" y="1032" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="start">Keterangan: garis penuh = asosiasi/komposisi; garis putus-putus = dependensi. Multiplisitas ditulis di kedua ujung relasi.</text>
+</svg>
