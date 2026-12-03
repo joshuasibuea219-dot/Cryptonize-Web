@@ -10,7 +10,7 @@ Versi saat ini berjalan dengan akun demo dan harga simulasi — order, deposit, 
 | Ketua | Joshua Togar Sibuea | 3312501104 |
 | Anggota | Iwan Gayus Pasaribu | 3312501107 |
 
-Repositori: <https://github.com/iwangayus123099/Uchiha-crytptonize-web>
+Repositori: <https://github.com/joshuasibuea219-dot/Cryptonize-Web>
 
 ## Layar
 - `/` — landing page dengan preview chart live

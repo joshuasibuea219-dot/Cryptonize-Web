@@ -134,7 +134,7 @@ def build():
          P('Cryptonize — Platform Web Edukasi Literasi Aset Kripto dengan Gamifikasi dan Simulasi Trading Real-Time', 'cell')],
         [P('Leader / Ketua Tim', 'cell'), P('Joshua Togar Sibuea (3312501104)', 'cell')],
         [P('Repositori GitHub', 'cell'),
-         P('https://github.com/iwangayus123099/Uchiha-crytptonize-web', 'cell')],
+         P('https://github.com/joshuasibuea219-dot/Cryptonize-Web', 'cell')],
     ]
     s.append(data_table(ident, [4.2 * cm, 12.3 * cm]))
     s.append(Spacer(1, 0.35 * cm))
@@ -260,7 +260,7 @@ def build():
     s.append(P('4. Source Code', 'h2'))
     s.append(P('Seluruh source code proyek Cryptonize telah dikelola menggunakan Git dan disimpan pada repositori '
                'GitHub tim:', 'body'))
-    s.append(P('• URL Repositori GitHub: https://github.com/iwangayus123099/Uchiha-crytptonize-web', 'body'))
+    s.append(P('• URL Repositori GitHub: https://github.com/joshuasibuea219-dot/Cryptonize-Web', 'body'))
     s.append(P('• Struktur utama: <font face="Courier">src/routes</font> (halaman), '
                '<font face="Courier">src/lib</font> (state &amp; logika), '
                '<font face="Courier">src/components</font> (komponen UI), '
